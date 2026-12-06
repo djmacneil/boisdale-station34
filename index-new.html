@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SKSZ174GDR"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-SKSZ174GDR');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home — Boisdale VFD (New Design Preview)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style-new.css">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+</head>
+<body class="page-wrap">
+
+  <header id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-title" aria-label="Boisdale Fire Station 34 — Home">
+        <span class="brand-mark"><i data-lucide="flame"></i></span>
+        <span class="brand-text">
+          <span class="brand-name">Boisdale Fire Station 34</span>
+          <span class="brand-sub">Volunteer Fire Department</span>
+        </span>
+      </a>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="pages/notices.html">Notices</a>
+        <a href="pages/firedept.html">Fire Dept.</a>
+        <a href="pages/calendar.html">Calendar</a>
+        <a href="pages/projects.html">Projects</a>
+        <a href="pages/community.html">Community</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-text">
+      <span class="hero-eyebrow"><i data-lucide="map-pin"></i> Boisdale, Nova Scotia</span>
+      <h1>Boisdale Fire Station 34</h1>
+      <p>Serving our community — notices, events, meeting minutes &amp; more</p>
+      <p class="hero-note"><i data-lucide="mail"></i> For all hall use requests/bookings please email <a href="mailto:boisdalevfd@gmail.com">boisdalevfd@gmail.com</a>.</p>
+    </div>
+  </div>
+
+  <div class="notices-ticker" id="notices-ticker">
+    <div class="ticker-label">⚠ Notice</div>
+    <div class="ticker-wrap">
+      <div class="ticker-inner" id="notices-container"></div>
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+      <div class="home-grid">
+
+        <!-- LEFT: Posts by category -->
+        <div class="home-posts">
+
+          <section class="home-section">
+            <div class="section-head">
+              <h2 class="page-title"><i data-lucide="siren" class="section-icon"></i><a href="pages/firedept.html">Fire Department</a></h2>
+              <p class="section-more"><a href="pages/firedept.html">Minutes &amp; documents →</a></p>
+            </div>
+            <div id="meetings-container"></div>
+          </section>
+
+          <section class="home-section">
+            <div class="section-head">
+              <h2 class="page-title"><i data-lucide="megaphone" class="section-icon"></i><a href="pages/community.html">Community Notices</a></h2>
+              <p class="section-more"><a href="pages/community.html">All community posts →</a></p>
+            </div>
+            <div id="community-container"></div>
+          </section>
+
+          <section class="home-section">
+            <div class="section-head">
+              <h2 class="page-title"><i data-lucide="wrench" class="section-icon"></i><a href="pages/projects.html">Project Updates</a></h2>
+              <p class="section-more"><a href="pages/projects.html">All projects →</a></p>
+            </div>
+            <div id="projects-container"></div>
+          </section>
+
+        </div>
+
+        <!-- RIGHT: Calendar -->
+        <aside class="home-calendar">
+          <div class="events-panel">
+            <div class="section-head">
+              <h2 class="page-title"><i data-lucide="calendar-days" class="section-icon"></i><a href="pages/calendar.html">Upcoming Events</a></h2>
+            </div>
+            <div id="events-container"></div>
+            <p class="section-more" style="margin-top:1rem"><a href="pages/calendar.html">View full calendar →</a></p>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <section class="slideshow-section" id="photo-section" hidden>
+    <div class="container">
+      <div class="section-head">
+        <h2 class="page-title"><i data-lucide="images" class="section-icon"></i>Around the Hall</h2>
+      </div>
+      <div class="slideshow" id="photo-slideshow">
+        <img id="slideshow-img-a" src="" alt="">
+        <img id="slideshow-img-b" src="" alt="">
+      </div>
+    </div>
+  </section>
+
+  <footer id="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        Boisdale Fire Station 34
+        <small>Boisdale Volunteer Fire Department</small>
+      </div>
+      <div class="footer-links">
+        <span><i data-lucide="map-pin"></i>3810 Grand Narrows Highway, Boisdale, NS</span>
+        <span><i data-lucide="phone"></i><a href="tel:9028712482" id="footer-phone">902-871-2482</a></span>
+        <span><i data-lucide="mail"></i><a href="mailto:boisdalevfd@gmail.com" id="footer-email">boisdalevfd@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/google-api.js"></script>
+  <script src="js/ui.js"></script>
+  <script>
+    GoogleAPI.fetchPostsByCategory('Notice')
+      .then(rows => {
+        if (rows.length === 0) return;
+        const ticker = document.getElementById("notices-ticker");
+        const inner  = document.getElementById("notices-container");
+        inner.textContent = rows.map(r => r[4] ? `-= ${r[3]}: ${r[4]} =-` : `-= ${r[3]} =-`).join("     ✦     ");
+        ticker.style.display = "flex";
+      })
+      .catch(e => console.warn("Could not load notices:", e.message));
+
+    UI.showLoading("events-container");
+    GoogleAPI.fetchCalendarEvents(CONFIG.CALENDAR_ID, 30)
+      .then(events => UI.renderEventsTable("events-container", events))
+      .catch(e => UI.showError("events-container", "Could not load events. " + e.message));
+
+    UI.showLoading("meetings-container");
+    GoogleAPI.fetchPostsByCategory('FireDept')
+      .then(rows => {
+        const el = document.getElementById('meetings-container');
+        el.innerHTML = rows.slice(0, 4).map(r => UI.buildPostCard(r)).join('') || '<p class="empty-msg">No fire department notices at this time.</p>';
+      })
+      .catch(e => UI.showError("meetings-container", e.message));
+
+    UI.showLoading("community-container");
+    GoogleAPI.fetchPostsByCategory('Community')
+      .then(rows => {
+        const el = document.getElementById('community-container');
+        el.innerHTML = rows.slice(0, 4).map(r => UI.buildPostCard(r)).join('') || '<p class="empty-msg">No community notices at this time.</p>';
+      })
+      .catch(e => UI.showError("community-container", e.message));
+
+    UI.showLoading("projects-container");
+    GoogleAPI.fetchPostsByCategory('Projects')
+      .then(rows => {
+        const el = document.getElementById('projects-container');
+        el.innerHTML = rows.slice(0, 4).map(r => UI.buildPostCard(r)).join('') || '<p class="empty-msg">No project updates.</p>';
+      })
+      .catch(e => UI.showError("projects-container", e.message));
+
+    GoogleAPI.listDriveFolder(CONFIG.DRIVE_FOLDERS.PHOTOS)
+      .then(files => {
+        const photos = files.filter(f => f.mimeType.startsWith("image/"));
+        if (!photos.length) return;
+        const wrap = document.getElementById("photo-slideshow");
+        const imgA = document.getElementById("slideshow-img-a");
+        const imgB = document.getElementById("slideshow-img-b");
+        const photoUrl = id => `https://drive.google.com/thumbnail?id=${id}&sz=w1200`;
+        function fadeSwap(imgEl, src) {
+          imgEl.style.opacity = 0;
+          setTimeout(() => { imgEl.src = src; imgEl.style.opacity = 1; }, 600);
+        }
+        let li = 0, ri = 1 % photos.length;
+        imgA.src = photoUrl(photos[li].id);
+        imgB.src = photoUrl(photos[ri].id);
+        imgA.style.opacity = 1;
+        imgB.style.opacity = 1;
+        wrap.style.display = "flex";
+        document.getElementById("photo-section").hidden = false;
+        setInterval(() => {
+          li = (li + 2) % photos.length;
+          fadeSwap(imgA, photoUrl(photos[li].id));
+        }, 4000);
+        setTimeout(() => {
+          setInterval(() => {
+            ri = (ri + 2) % photos.length;
+            fadeSwap(imgB, photoUrl(photos[ri].id));
+          }, 4000);
+        }, 2000);
+      })
+      .catch(() => {});
+
+    lucide.createIcons();
+    GoogleAPI.fetchConfig().then(cfg => UI.applyConfig(cfg)).catch(e => console.error("fetchConfig error:", e));
+
+    GoogleAPI.listDriveFolder(CONFIG.DRIVE_FOLDERS.HEADER_IMAGES)
+      .then(files => {
+        const hero = document.querySelector(".hero");
+        if (!hero) return;
+        const heroText = hero.querySelector(".hero-text");
+        const left  = files.find(f => f.name.replace(/\.[^.]+$/, "") === "Header_Left_Image");
+        const right = files.find(f => f.name.replace(/\.[^.]+$/, "") === "Header_Right_Image");
+        if (left) {
+          const img = document.createElement("img");
+          img.src = `https://drive.google.com/thumbnail?id=${left.id}&sz=w300`;
+          img.className = "hero-img";
+          img.alt = "";
+          hero.insertBefore(img, heroText);
+        }
+        if (right) {
+          const img = document.createElement("img");
+          img.src = `https://drive.google.com/thumbnail?id=${right.id}&sz=w300`;
+          img.className = "hero-img";
+          img.alt = "";
+          hero.appendChild(img);
+        }
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>
