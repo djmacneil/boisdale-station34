@@ -60,6 +60,9 @@ manage.html sends `action: 'edit'` and `action: 'delete'` for posts, both keyed 
 ### Code.gs Repo Sync
 `appscript/Code.gs` is the canonical source for the Apps Script. Any manual edits made directly in the Google Apps Script editor must be reflected back in Code.gs and committed. When diagnosing calendar bugs, always check Code.gs first — if it's out of date with the live script, the repo is not the source of truth.
 
+### Site Design (2026-12 refresh)
+Every page shares the same header/footer markup — copy it from an existing page when adding a new one: header `a.site-title > .brand-mark (inline SVG flame) + .brand-text`, footer `.footer-inner > .footer-brand + .footer-links` (inline SVG icons, keep `#footer-phone`/`#footer-email`). Each page `<head>` loads the Google Fonts link (Inter + Fraunces) before `css/style.css`. Icons in shared chrome are inline SVG so pages don't need Lucide. Content-page headings are `<h1 class="page-title">` (Fraunces display font).
+
 ### Google Analytics
 GA4 tag `G-SKSZ174GDR` is in the `<head>` of every page. When adding new HTML pages, always include the gtag snippet immediately after `<head>`. The tag ID is `G-SKSZ174GDR`.
 

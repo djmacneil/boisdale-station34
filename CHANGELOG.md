@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-05
+
+### Site-wide visual refresh (no functional changes)
+- **css/style.css rewritten** with a more modern look: Inter body font + Fraunces display headings (Google Fonts), softer neutral background with subtle tartan, rounded cards with soft shadows, pill-style nav and category badges, timeline-style Upcoming Events panel, calmer notice ticker (pauses on hover), dark two-column footer with icons. All existing class names/IDs kept so `ui.js` rendering is unchanged.
+- **New shared header markup** on every page: `a.site-title` with `.brand-mark` (inline SVG flame) + `.brand-name` / `.brand-sub`. Header is sticky.
+- **New shared footer markup** on every page: `.footer-inner` with `.footer-brand` and `.footer-links` (inline SVG icons); `#footer-phone` / `#footer-email` IDs preserved for `applyConfig()`.
+- **index.html** — hero gains location label and boxed hall-booking note; section headings use `.section-head` with the "View all" link on the right; events in an `.events-panel` card (moves above posts on mobile); slideshow wrapped in an "Around the Hall" section (`#photo-section`, revealed only when photos load).
+- Admin pages without `<main>` now keep the footer at the bottom of the viewport (`.page-wrap > footer { margin-top: auto; }`).
+
 ## 2026-08-17
 
 ### manage.html
